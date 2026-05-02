@@ -1,0 +1,4 @@
+com/example/app/book/BookServiceTest.class
+com/example/app/book/BookRepositoryTest.class
+com/example/app/ApplicationTests.class
+com/example/app/author/AuthorServiceTest.class
